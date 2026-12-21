@@ -1,0 +1,10 @@
+{
+	"title": "Fireskull",
+	"type": "weapon",
+	"tags": [ "fun", "cartoon" ],
+	"ignore": [
+		"*.psd",
+		"*.vcproj",
+		"*.svn*"
+	]
+}
